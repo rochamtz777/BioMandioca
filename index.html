@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BioMandioca | Inovação Agrinho 2026</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            <i class="fa-solid fa-leaf"></i> BioMandioca
+        </div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#processo">O Ciclo</a></li>
+            <li><a href="#laboratorio">Laboratório</a></li>
+            <li><a href="#impacto">Impacto</a></li>
+        </ul>
+        <div>
+            <button class="btn-icon" id="themeToggle" title="Alterar Tema">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <img src="./assets/hero-mandioca.jpg" 
+             onerror="this.src='https://images.unsplash.com/photo-1592417817098-8f3d6eb19675?auto=format&fit=crop&w=1920&q=80'" 
+             alt="Plantação" class="hero-bg">
+        <div class="overlay"></div>
+        <div class="hero-content">
+            <span class="tagline">Agrinho 2026</span>
+            <h1>A Revolução Sustentável Nasce no Campo Paranaense</h1>
+            <p>Descubra como o amido de mandioca está substituindo o plástico convencional, gerando renda para o agricultor e salvando o meio ambiente.</p>
+            <a href="#processo" class="btn-cta">Entenda o Processo <i class="fa-solid fa-arrow-down"></i></a>
+        </div>
+    </header>
+
+    <main>
+        <section class="container" id="processo">
+            <h2 class="section-title">Do Solo à Tecnologia</h2>
+            <p class="section-subtitle">O ciclo completo de um material 100% biodegradável e renovável.</p>
+
+            <div class="process-grid">
+                <div class="process-card">
+                    <span class="process-step">1</span>
+                    <i class="fa-solid fa-tractor process-icon"></i>
+                    <h3>Plantio e Colheita</h3>
+                    <p>O Paraná é líder na produção. A mandioca é cultivada por agricultura familiar, fortalecendo a economia local.</p>
+                </div>
+                <div class="process-card">
+                    <span class="process-step">2</span>
+                    <i class="fa-solid fa-flask process-icon"></i>
+                    <h3>Extração do Amido</h3>
+                    <p>Nas indústrias, a raiz é processada para extrair o polvilho doce (amido), a base rica em polímeros naturais.</p>
+                </div>
+                <div class="process-card">
+                    <span class="process-step">3</span>
+                    <i class="fa-solid fa-microscope process-icon"></i>
+                    <h3>Biopolimerização</h3>
+                    <p>Com adição de água, vinagre e glicerina, o amido sofre gelatinização, transformando-se em plástico flexível.</p>
+                </div>
+                <div class="process-card">
+                    <span class="process-step">4</span>
+                    <i class="fa-solid fa-recycle process-icon"></i>
+                    <h3>Decomposição</h3>
+                    <p>Após o uso, o bioplástico retorna à terra. Em até 90 dias ele se degrada, servindo como adubo orgânico.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="laboratorio">
+            <h2 class="section-title">Laboratório Virtual</h2>
+            <p class="section-subtitle">A ciência por trás do bioplástico. Explore os ingredientes essenciais da receita.</p>
+
+            <div class="lab-section">
+                <div class="tabs">
+                    <button class="tab-btn active" data-target="tab-amido">Amido (Polvilho)</button>
+                    <button class="tab-btn" data-target="tab-vinagre">Ácido Acético (Vinagre)</button>
+                    <button class="tab-btn" data-target="tab-glicerina">Glicerina</button>
+                    <button class="tab-btn" data-target="tab-receita"><i class="fa-solid fa-list-check"></i> Receita Completa</button>
+                </div>
+
+                <div class="tab-content active" id="tab-amido">
+                    <i class="fa-solid fa-wheat-awn" style="font-size: 4rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h3>A Base Polimérica</h3>
+                    <p style="max-width: 600px; margin: 0 auto;">O amido é composto por amilose e amilopectina. Quando aquecido com água, ele incha e suas moléculas se desorganizam (gelatinização), criando uma masa viscosa que forma o filme plástico.</p>
+                </div>
+
+                <div class="tab-content" id="tab-vinagre">
+                    <i class="fa-solid fa-bottle-droplet" style="font-size: 4rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h3>O Desestruturador</h3>
+                    <p style="max-width: 600px; margin: 0 auto;">O vinagre fornece íons que quebram as cadeias complexas da amilopectina do amido. Isso é crucial para que o plástico não fique quebradiço e opaco, deixando-o mais homogêneo.</p>
+                </div>
+
+                <div class="tab-content" id="tab-glicerina">
+                    <i class="fa-solid fa-droplet" style="font-size: 4rem; color: var(--primary); margin-bottom: 20px;"></i>
+                    <h3>O Plastificante</h3>
+                    <p style="max-width: 600px; margin: 0 auto;">Sem a glicerina, o filme de amido secaria e racharia. A glicerina se aloja entre as cadeias de polímeros, permitindo que elas deslizem umas sobre as outras, garantindo flexibilidade.</p>
+                </div>
+
+                <div class="tab-content" id="tab-receita">
+                    <h3>Faça na Feira de Ciências!</h3>
+                    <div class="recipe-box">
+                        <ul>
+                            <li><strong>1 colher de sopa</strong> de Amido de Mandioca (Polvilho Doce)</li>
+                            <li><strong>4 colheres de sopa</strong> de Água</li>
+                            <li><strong>1 colher de chá</strong> de Vinagre branco</li>
+                            <li><strong>1 colher de chá</strong> de Glicerina líquida bidestilada</li>
+                        </ul>
+                        <p style="margin-top: 15px; font-size: 0.9rem;"><em>Modo de preparo: Misture tudo a frio. Leve ao fogo baixo mexendo sempre até virar uma goma transparente. Espalhe em uma superfície lisa (papel manteiga ou placa de vidro) e deixe secar por 24 a 48 horas.</em></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-bg">
+            <div class="stats-container">
+                <div class="stat-item">
+                    <h3 class="counter" data-target="70">0</h3>
+                    <p>% Produção Nacional PR</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="90">0</h3>
+                    <p>Dias para Decompor</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="400">0</h3>
+                    <p>Anos Plástico Comum</p>
+                </div>
+                <div class="stat-item">
+                    <h3 class="counter" data-target="100">0</h3>
+                    <p>% Biodegradável</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="container" id="impacto">
+            <h2 class="section-title">Calculadora de Impacto</h2>
+            <p class="section-subtitle">Veja a diferença real que a substituição de materiais pode fazer na sua rotina.</p>
+
+            <div class="calculator">
+                <h3>Quantas sacolas de mercado você utiliza por semana?</h3>
+                <div class="calc-input-wrapper">
+                    <input type="number" id="inputQtd" placeholder="Ex: 10" min="1">
+                    <button class="calc-btn" id="btnCalcular">Simular 1 Ano</button>
+                </div>
+                <p id="msgErro" style="color: #ef4444; display: none; font-weight: bold;">Por favor, digite um número maior que zero!</p>
+
+                <div class="result-panel" id="painelResultado">
+                    <div class="result-card result-bad">
+                        <i class="fa-solid fa-skull-crossbones" style="font-size: 2rem; color: #ef4444; margin-bottom: 10px;"></i>
+                        <h4 style="color: #ef4444; font-size: 1.5rem;">Cenário Atual (Petróleo)</h4>
+                        <p style="margin-top: 10px;">Você geraria <strong><span id="resPetroleo">0</span> sacolas</strong> por ano.</p>
+                        <p style="font-size: 0.9rem; margin-top: 5px;">Elas permaneceriam no solo ou oceanos poluindo até o ano de <strong><span id="anoFuturo">0</span></strong>.</p>
+                    </div>
+                    
+                    <div class="result-card result-good">
+                        <i class="fa-solid fa-leaf" style="font-size: 2rem; color: #22c55e; margin-bottom: 10px;"></i>
+                        <h4 style="color: #15803d; font-size: 1.5rem;">Futuro Sustentável (Mandioca)</h4>
+                        <p style="margin-top: 10px;">As mesmas <strong><span id="resBio">0</span> sacolas</strong>.</p>
+                        <p style="font-size: 0.9rem; margin-top: 5px;">Desapareceriam totalmente em <strong>3 meses</strong>, podendo virar adubo orgânico.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">BioMandioca</div>
+            <div style="text-align: right;">
+                <p>Desenvolvido para a Categoria Front-End Premium</p>
+                <p>Programa Agrinho 2026 - Paraná</p>
+            </div>
+        </div>
+        <p>&copy; 2026 Projeto de Tecnologias Limpas. Código desenvolvido com foco em acessibilidade e design responsivo.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
